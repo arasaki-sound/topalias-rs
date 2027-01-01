@@ -1,6 +1,6 @@
 [package]
 name = "topalias-rs"
-version = "1.7.1"
+version = "1.7.3"
 edition = "2024"
 authors = ["Sergey Chudakov <sergeychudakov4@yandex.ru>"]
 description = "Linux bash aliases generator (Rust port) for https://linux.org.ru"
