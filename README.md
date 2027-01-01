@@ -1,4 +1,6 @@
-# topalias-rust
+# topalias-rs
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=arasaki-sound.topalias-rs)
 
 ```
 sudo apt install golang-go # sudo snap install go
