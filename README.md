@@ -13,6 +13,7 @@ topalias-rs # topalias-rust
 # LOR: https://linux.org.ru
 # Linux Format journal magazine Ubuntu Gate 26.04.6: https://github.com/CSRedRat/topalias
 # https://RuOps.Dev: https://github.com/ruopsdev/topalias
+# TopAlias-Rust: https://github.com/meteoritt/topalias-rust
 '''
 
 ![generated bash aliases](https://github.com/arasaki-sound/topalias-rs/blob/main/Screenshot%20From%202027-01-01%2016-02-46.png)
