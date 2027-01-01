@@ -1,0 +1,12 @@
+/home/sergei/git/topalias-rs/topalias-rs/target/debug/deps/anstyle-3c475bea3b5e806a.d: /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/sergei/git/topalias-rs/topalias-rs/target/debug/deps/libanstyle-3c475bea3b5e806a.rlib: /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/sergei/git/topalias-rs/topalias-rs/target/debug/deps/libanstyle-3c475bea3b5e806a.rmeta: /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs /home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs
+
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/lib.rs:
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/macros.rs:
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/color.rs:
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/effect.rs:
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/reset.rs:
+/home/sergei/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anstyle-1.0.15/src/style.rs:

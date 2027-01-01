@@ -1,0 +1,1 @@
+/home/sergei/git/topalias-rs/topalias-rs/target/release/topalias-rs: /home/sergei/git/topalias-rs/topalias-rs/src/aliascore.rs /home/sergei/git/topalias-rs/topalias-rs/src/cli.rs /home/sergei/git/topalias-rs/topalias-rs/src/main.rs /home/sergei/git/topalias-rs/topalias-rs/src/statistic.rs
