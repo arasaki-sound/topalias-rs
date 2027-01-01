@@ -1,4 +1,4 @@
-# topalias-rust
+# topalias-rs
 
 ```
 sudo apt install golang-go # sudo snap install go
