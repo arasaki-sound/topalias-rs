@@ -1,12 +1,13 @@
 # topalias-rust
 
-'''
+```
 sudo apt install golang-go # sudo snap install go
 sudo apt install crates
 crates install topalias-rs # crates install topalias-rust
 PATH=$PATH:$HOME"/.cargo/bin"
 #HOME=$HOME:"/home/"$USER"/.cargo/bin"
 topalias-rs # topalias-rust
+```
 # python https://github.com/meteoritt/topalias
 # Esperanto language: https://github.com/lbyFkmn32167/topalias-esperanto
 # LOR: https://linux.org.ru
@@ -14,4 +15,4 @@ topalias-rs # topalias-rust
 # https://RuOps.Dev: https://github.com/ruopsdev/topalias
 '''
 
-![generated bash aliases](https://github.com/arasaki-sound/topalias-rs/raw/master/images/bash_screenshot.png "Bash topalias output")
+![generated bash aliases](https://github.com/arasaki-sound/topalias-rs/blob/main/Screenshot%20From%202027-01-01%2016-02-46.png)
