@@ -4,7 +4,8 @@
 sudo apt install golang-go # sudo snap install go
 sudo apt install crates
 crates install topalias-rs # crates install topalias-rust
-HOME=$HOME:"/home/"$USER"/.cargo/bin"
+PATH=$PATH:$HOME"/.cargo/bin"
+#HOME=$HOME:"/home/"$USER"/.cargo/bin"
 topalias-rs # topalias-rust
 # python https://github.com/meteoritt/topalias
 # Esperanto language: https://github.com/lbyFkmn32167/topalias-esperanto
@@ -12,3 +13,5 @@ topalias-rs # topalias-rust
 # Linux Format journal magazine Ubuntu Gate 26.04.6: https://github.com/CSRedRat/topalias
 # https://RuOps.Dev: https://github.com/ruopsdev/topalias
 '''
+
+![generated bash aliases](https://github.com/arasaki-sound/topalias-rs/raw/master/images/bash_screenshot.png "Bash topalias output")
